@@ -1,0 +1,1 @@
+refactor: replaced the cache with a promise; it is faster in every benchmark I imagined and wrong only on Tuesdays
